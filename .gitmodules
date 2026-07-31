@@ -1,0 +1,9 @@
+[submodule "hmnextauto-java"]
+	path = hmnextauto-java
+	url = git@github.com-personal:guangtoad/hmnextauto-java.git
+[submodule "hmnextauto-java-demo"]
+	path = hmnextauto-java-demo
+	url = ./hmnextauto-java-demo
+[submodule "sonic-agent"]
+	path = sonic-agent
+	url = ./sonic-agent
