@@ -10,3 +10,6 @@
 */target
 /docs/private/
 *.log
+mini
+config
+plugins
